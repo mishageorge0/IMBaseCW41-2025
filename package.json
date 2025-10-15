@@ -6,8 +6,8 @@
     "@cap-js/hana": "^2",
     "@sap/cds": "^9",
     "@sap/cds-dk": "^9.4.1",
-    "express": "^4",
-    "@sap/xssec": "^4"
+    "@sap/xssec": "^4",
+    "express": "^4"
   },
   "devDependencies": {
     "@cap-js/cds-test": "^0.4.0",
